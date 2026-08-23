@@ -1,81 +1,65 @@
-TaskFlow
+# TaskFlow
 
 TaskFlow is a simple and responsive task management application built with HTML, CSS, and JavaScript. It helps users quickly record tasks, mark them as completed, and remove tasks they no longer need.
 
-Features
+## Live Demo
 
-Add a new task using the Add button or the Enter key.
+[Open TaskFlow](https://aymanbassam.github.io/taskflow/)
 
-Prevent empty tasks from being added.
+## Features
 
-Display active tasks in a pending tasks section.
+- Add a new task using the Add button or the Enter key.
+- Prevent empty tasks from being added.
+- Display active tasks in a pending tasks section.
+- Move finished tasks to a completed tasks section.
+- Delete pending or completed tasks.
+- Automatically clear and refocus the input after adding a task.
+- Responsive layout for desktop and mobile screens.
 
-Move finished tasks to a completed tasks section.
+## Technologies
 
-Delete pending or completed tasks.
+- HTML5
+- CSS3
+- JavaScript ES6+
+- DOM manipulation
 
-Automatically clear and refocus the input after adding a task.
+## Project Structure
 
-Responsive layout for desktop and mobile screens.
-
-Technologies
-
-HTML5
-
-CSS3
-
-JavaScript ES6+
-
-DOM manipulation
-
-Project Structure
-
+```text
 taskflow/
 ├── index.html
 ├── style.css
 ├── script.js
 └── README.md
+```
 
-How to Run
+## How to Run
 
-Download or clone the project.
-
-Open the project folder.
-
-Open index.html in a web browser.
+1. Download or clone the project.
+2. Open the project folder.
+3. Open `index.html` in a web browser.
 
 No installation or external dependencies are required.
 
-How It Works
+## How It Works
 
-The user enters a task in the input field.
+1. The user enters a task in the input field.
+2. JavaScript handles the form submission without reloading the page.
+3. A new task element is created and added to the pending tasks list.
+4. Clicking **Complete** moves the task to the completed tasks list.
+5. Clicking **Delete** removes the task from the page.
 
-JavaScript handles the form submission without reloading the page.
+## What I Practiced
 
-A new task element is created and added to the pending tasks list.
+- Selecting HTML elements with `querySelector()`.
+- Handling form submission and click events.
+- Preventing default form behavior with `preventDefault()`.
+- Reading and validating user input.
+- Creating elements with `createElement()`.
+- Adding, moving, and removing DOM elements.
+- Organizing JavaScript with ES6+ syntax.
+- Testing common user interactions and edge cases.
 
-Clicking Complete moves the task to the completed tasks list.
-
-Clicking Delete removes the task from the page.
-
-What I Practiced
-
-Selecting HTML elements with querySelector().
-
-Handling form submission and click events.
-
-Preventing default form behavior with preventDefault().
-
-Reading and validating user input.
-
-Creating elements with createElement().
-
-Adding, moving, and removing DOM elements.
-
-Organizing JavaScript with ES6+ syntax.
-
-Testing common user interactions and edge cases.
-
-Current Limitation
+## Current Limitation
 
 Tasks are stored only while the page is open. Refreshing the page removes them because persistent browser storage is not included in this version.
